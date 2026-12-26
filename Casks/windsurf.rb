@@ -1,8 +1,8 @@
 cask "windsurf" do
-  version "3.18.2"
-  sha256 "7158bbf352152f626403fb9af5b0429faaf2fc5080fad1a9c9e4368d92babe8a"
+  version "3.18.13"
+  sha256 "44916f73d8ebd54b9ba52b6aaa5a0169639ceacfa069d101beb0ed6fe8e26a8d"
 
-  url "https://windsurf-stable.codeiumdata.com/darwin-arm64-dmg/stable/b22fc24837bd3ed25768af47d2f58185381c8a81-887903dced41ffffabf212a429614bf2/Devin-darwin-arm64-3.18.2.dmg",
+  url "https://windsurf-stable.codeiumdata.com/darwin-arm64-dmg/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/Devin-darwin-arm64-3.18.13.dmg",
       verified: "windsurf-stable.codeiumdata.com/"
   name "Windsurf"
   desc "Windsurf Editor by Codeium"
